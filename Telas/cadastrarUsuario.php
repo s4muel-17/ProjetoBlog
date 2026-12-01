@@ -25,12 +25,6 @@
         <label>Nome de Usuário: </label>
         <input type="text" id="nome" name="nome" /><br><br>
 
-        <label>Telefone: </label>
-        <input type="text" id="telefone" name="telefone" /><br><br>
-
-        <label>Email: </label>
-        <input type="text" id="email" name="email" /><br><br>
-
         <label>Senha: </label>
         <input type="text" id="senha" name="senha" /><br><br>
 

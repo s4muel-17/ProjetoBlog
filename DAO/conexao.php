@@ -2,20 +2,17 @@
     namespace Blog\Projeto\DAO;
 
     class Conexao{
-        function conectar(){
-        try{
-            $connect = mysqli_connect('localhost','root','', 'blog');
-            if($connect){
-                echo "Conectado!";
-                return $connect;
-            }else{
-                echo "Conexão Falhou!";
-            }
+        public function __conectar() {
+    try {
+        $this->conexao = new PDO(
+            "mysql:host=localhost;dbname=SEU_BANCO;charset=utf8mb4",
+            "root",
+            "",
+            [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]
+        );
+    } catch (PDOException $e) {
+        throw new RuntimeException("Erro ao conectar ao banco.");
+    }
         }
-            catch(Exception $erro)
-            {
-            echo "<br><br>Algo deu errado!<br><br>".$erro;
-            }
-        }//fim do método
-    }//fim da classe
+    }
 ?>
