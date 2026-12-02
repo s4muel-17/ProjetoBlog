@@ -1,5 +1,5 @@
 <?php
-    namespace redeSocial\Projeto\Model;
+    namespace Blog\Projeto\Model;
 
     class Compra{
         //Atributo é private = Encapsulamneto

@@ -13,6 +13,9 @@
     <h1>Bem-Vindo!</h1><br><br><br>
     <button><a href="telas/cadastrarUsuario.php">Cadastrar Usuario</a></button><br><br>
     <button><a href="telas/realizarCompra.php">Realizar uma Compra</a></button><br><br>
+    <button><a href="telas/ConsultarUsuario.php">Login</a></button><br><br>
+    
+
     
 </body>
 </html>

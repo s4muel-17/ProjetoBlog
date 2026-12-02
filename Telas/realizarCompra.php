@@ -46,6 +46,8 @@
         <input type="password" id="cvv" name="cvv" maxlength="4"
                inputmode="numeric" autocomplete="cc-csc" required /><br><br>
 
+        <button><a href="atualizarCartao.php">Atualizar</a></button><br><br>
+
         <button type="submit">Pagar</button>
     </form><br><br>
     

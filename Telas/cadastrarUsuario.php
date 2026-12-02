@@ -25,6 +25,12 @@
         <label>Nome de Usuário: </label>
         <input type="text" id="nome" name="nome" /><br><br>
 
+        <label>Telefone: </label>
+        <input type="text" id="telefone" name="telefone" /><br><br>
+
+        <label>Email: </label>
+        <input type="text" id="email" name="email" /><br><br>
+
         <label>Senha: </label>
         <input type="text" id="senha" name="senha" /><br><br>
 
@@ -32,6 +38,9 @@
         <input type="text" id="senha" name="senha" /><br><br>
 
         <button type="submit">Cadastrar
+
+        <button><a href="atualizarUsuario.php">Recuperar senha</a></button>
+
         <?php
             if(isset($_POST['nome'])){
                 $nome = $_POST['nome'];

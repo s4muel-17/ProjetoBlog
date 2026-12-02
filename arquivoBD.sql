@@ -23,6 +23,8 @@ create table compra(
 
 alter table usuario drop column email;
 
+select * from usuario;
+
 select * from compra;
 
 DELETE FROM compra
@@ -31,4 +33,4 @@ WHERE codigo = 3;
 
 select * from usuario where codigo = 1;
 
-alter table compra modify validade varchar(250) not null;
+alter table usuario modify senha varchar(255) not null;
