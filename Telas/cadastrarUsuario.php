@@ -32,12 +32,13 @@
         <input type="text" id="email" name="email" /><br><br>
 
         <label>Senha: </label>
-        <input type="text" id="senha" name="senha" /><br><br>
+        <input type="password" id="senha" name="senha" required/><br><br>
 
-        <label>Confirmar Senha: </label>
-        <input type="text" id="senha" name="senha" /><br><br>
+        <label>Confirmar senha: </label>
+        <input type="password" id="senha" name="senha" required/><br><br>
 
-        <button type="submit">Cadastrar
+
+        <button type="submit">Cadastrar</button>
 
         <button><a href="atualizarUsuario.php">Recuperar senha</a></button>
 

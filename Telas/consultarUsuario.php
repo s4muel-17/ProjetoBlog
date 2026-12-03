@@ -28,10 +28,12 @@
         <label>Senha: </label>
         <input type="password" id="senha" name="senha" required/><br><br>
 
-        <button type="submit">Login
+        <button type="submit">Login</button>
+
+        <button><a href="cadastrarUsuario.php">Não possui uma conta?</a></button>
             <?php
                 if(isset($_POST['email'])){
-                $mensagem = $consultar->consultarUsuario($conexao, $_POST['email']);
+                $mensagem = $consultar->consultarUsuario($conexao, $_POST['email'], $_POST['senha']);
                 }
             ?>
         </button>

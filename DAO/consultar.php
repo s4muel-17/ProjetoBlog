@@ -10,7 +10,7 @@ class Consultar {
             $conn = $conexao->conectar();
 
             // Prepared statement: evita SQL Injection
-            $stmt = mysqli_prepare($conn, "select codigo, nome, telefone, email, senha FROM usuario WHERE email = ?");
+            $stmt = mysqli_prepare($conn, "select codigo, email, senha FROM usuario WHERE email = ?");
             mysqli_stmt_bind_param($stmt, "s", $email);
             mysqli_stmt_execute($stmt);
 
